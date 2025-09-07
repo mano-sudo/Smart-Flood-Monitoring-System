@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "583808296604",
+    "project_id": "push-notification-for-smfs",
+    "storage_bucket": "push-notification-for-smfs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583808296604:android:0aede570af10bbce69af59",
+        "android_client_info": {
+          "package_name": "com.example.capstone_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA62PkznUGRTecPFKomLD-Ml9r1Nlco_gM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

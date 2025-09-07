@@ -1,0 +1,6 @@
+
+ip address change
+
+Get-ChildItem -Path . -Filter *.dart -Recurse | ForEach-Object {
+    (Get-Content $_.FullName) -replace "192.168.100.7", "192.168.100.9" | Set-Content $_.FullName
+}
